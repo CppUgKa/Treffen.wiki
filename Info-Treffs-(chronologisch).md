@@ -9,9 +9,18 @@ Wir waren über 50 Besucher und haben über unsere Ziele gebrainstormt, Rainer G
 * Vortrags-Audioaufzeichnung (http://grimm-jaud.de/images/stories/audio/FunktionaleProgrammierung.mp3)
 * Diskussions-Audioaufzeichnung (http://grimm-jaud.de/images/stories/audio/FunktionaleProgrammierung_Diskussion.mp3)
 
-
 # 2. Info-Treff am 08. Februar 2017
 
 Test-Driven Development (Workshop & Code Dojo von Dr. Michael König)
 
-Wir waren ca. 30 Besucher.
+1. Einführung in Test-Driven Development (TDD) 
+2. Code Dojo mit Pair/Mob Programming (etwa 75 Minuten) 
+3. Nachbesprechung und Diskussion 
+
+Wir waren ca. 30 Besucher und haben unsere Umfrage-Ergebnisse besprochen, unsere Lightning-Talks für 10. Mai angefangen zu organisieren, Michael Königs TDD-Einführung angehört, TDD am Roman-Numerals-Kata geübt und schließlich Michael Königs Implementierung angeschaut und über alles diskutiert. Natürlich haben wir ab 22 Uhr noch in lockerer Runde gefachsimpelt. Die Details:
+
+* Folien als PDF
+* Vortrags-Audioaufzeichnung
+* Diskussions-Audioaufzeichnung
+
+# 3. Info-Treff am 08. März 2017
