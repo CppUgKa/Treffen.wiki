@@ -19,8 +19,8 @@ Test-Driven Development (Workshop & Code Dojo von Dr. Michael König)
 
 Wir waren ca. 30 Besucher und haben unsere Umfrage-Ergebnisse besprochen, unsere Lightning-Talks für 10. Mai angefangen zu organisieren, Michael Königs TDD-Einführung angehört, TDD am Roman-Numerals-Kata geübt und schließlich Michael Königs Implementierung angeschaut und über alles diskutiert. Natürlich haben wir ab 22 Uhr noch in lockerer Runde gefachsimpelt. Die Details:
 
-* [Folien als PDF](https://github.com/CppUgKa/Treffen/blob/master/Treff2/TDD_C%2B%2B.pdf)
-* [Vortrags-Audioaufzeichnung](https://github.com/CppUgKa/Treffen/blob/master/Treff2/Treff2_TDD_Intro_MichaelKoenig_170208.mp3)
-* [Diskussions-Audioaufzeichnung](https://github.com/CppUgKa/Treffen/blob/master/Treff2/Treff2_TDD_Diskussion_MichaelKoenig_170208.mp3)
+* [Folien als PDF (https://github.com/CppUgKa/Treffen/blob/master/Treff2/TDD_C%2B%2B.pdf)](https://github.com/CppUgKa/Treffen/blob/master/Treff2/TDD_C%2B%2B.pdf)
+* [Vortrags-Audioaufzeichnung (https://github.com/CppUgKa/Treffen/blob/master/Treff2/Treff2_TDD_Intro_MichaelKoenig_170208.mp3)](https://github.com/CppUgKa/Treffen/blob/master/Treff2/Treff2_TDD_Intro_MichaelKoenig_170208.mp3)
+* [Diskussions-Audioaufzeichnung (https://github.com/CppUgKa/Treffen/blob/master/Treff2/Treff2_TDD_Diskussion_MichaelKoenig_170208.mp3)](https://github.com/CppUgKa/Treffen/blob/master/Treff2/Treff2_TDD_Diskussion_MichaelKoenig_170208.mp3)
 
 # 3. Info-Treff am 08. März 2017
