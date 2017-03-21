@@ -33,15 +33,12 @@ Folgende Beispiele neuer C++11/14/17-Features im praktischen Einsatz wurden geze
 * Variadic Template Parameter (Un-)Packing
 * Random Bits of Thrill
 
-Wir waren knapp 40 Besucher, haben kurz unsere Lightning-Talks für 10. Mai weiter organisiert und dann Timo Bingmanns Livecoding zu C++ Goodies genossen. Natürlich haben wir ab 22 Uhr noch in lockerer Runde gefachsimpelt. Die Details:
+Wir waren knapp 40 Besucher, haben kurz unsere Lightning-Talks für 10. Mai weiter organisiert und dann Timos Livecoding zu C++ Goodies genossen. Natürlich haben wir ab 22 Uhr noch in lockerer Runde gefachsimpelt. Die Details:
 
 * [Timo Bingmanns Blogeintrag zu dem Event](http://panthema.net/2017/0308-Cpp-Goodies-Talk/)
-* 90min Youtube-Video des deutschsprachigen Live-Codings (https://youtu.be/WBLOqX1Fz0E)
-* mp3
-* The source code I wrote for the presentation and the slides
-are available in a github repository https://github.com/bingmann/2017-cpp-goodies.
-
-
+* [Youtube-Video des deutschsprachigen Live-Codings](https://youtu.be/WBLOqX1Fz0E)
+* [Audioaufzeichnung des Live-Codings, mit besserer Qualität der Publikumskommentare](github)
+* [Source-Code und Folien für das Live-Coding](https://github.com/bingmann/2017-cpp-goodies)
 
 
 # 4. Info-Treff am 12. April 2017
