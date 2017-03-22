@@ -37,7 +37,7 @@ Wir waren knapp 40 Besucher, haben kurz unsere Lightning-Talks für 10. Mai weit
 
 * [Timo Bingmanns Blogeintrag zu dem Event](http://panthema.net/2017/0308-Cpp-Goodies-Talk/)
 * [Youtube-Video des deutschsprachigen Live-Codings](https://youtu.be/WBLOqX1Fz0E)
-* [Audioaufzeichnung des Live-Codings, mit besserer Qualität der Publikumskommentare](github)
+* [Audioaufzeichnung des Live-Codings, mit besserer Qualität der Publikumskommentare](https://github.com/CppUgKa/Treffen/blob/master/Treff3/LivecodingMitBesucherkommentaren.mp3)
 * [Source-Code und Folien für das Live-Coding](https://github.com/bingmann/2017-cpp-goodies)
 
 
