@@ -5,4 +5,5 @@ http://www.informit.com/promotions/informit-community-groups-program-member-info
 - Mit dem Discount-Code DIGITALCOMMUNITY sparst du 45% bei eBooks und Digital-Learning-Produkten
 
 https://app.oreilly.com/partner/center/
+- [free Ebooks](http://www.oreilly.com/free/reports.html?cmp=mp-sh-na-free-lp-lgen_13336_494_pc)
 - <a href="http://www.oreilly.com/pub/cpc/72084"><img src="http://www.oreilly.com/partner_file/1_120x90.gif" /></a>
