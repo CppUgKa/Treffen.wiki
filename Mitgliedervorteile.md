@@ -8,3 +8,11 @@ https://app.oreilly.com/partner/center/
 - [free Ebooks](http://www.oreilly.com/free/reports.html?cmp=mp-sh-na-free-lp-lgen_13336_494_pc)
 - Use discount code USRG and get 20% off passes to [O'Reilly conferences](https://www.oreilly.com/conferences/) including OSCON, Strata + Hadoop World, Velocity, O'Reilly Software Architecture and more.
 - <a href="http://www.oreilly.com/pub/cpc/72084"><img src="http://www.oreilly.com/partner_file/1_120x90.gif" /></a>
+
+Upcoming:
+
+https://cppcon.org/sponsorship/
+- for marketing
+
+https://www.jetbrains.com
+- for CLion
