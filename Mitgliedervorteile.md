@@ -9,10 +9,10 @@ https://app.oreilly.com/partner/center/
 - Use discount code USRG and get 20% off passes to [O'Reilly conferences](https://www.oreilly.com/conferences/) including OSCON, Strata + Hadoop World, Velocity, O'Reilly Software Architecture and more.
 - <a href="http://www.oreilly.com/pub/cpc/72084"><img src="http://www.oreilly.com/partner_file/1_120x90.gif" /></a>
 
-Upcoming:
-
-https://cppcon.org/sponsorship/
+https://cppcon.org/sponsors/
 - for marketing
+
+Upcoming:
 
 https://www.jetbrains.com
 - for CLion
