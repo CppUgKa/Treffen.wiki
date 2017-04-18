@@ -42,3 +42,30 @@ Wir waren knapp 40 Besucher, haben kurz unsere Lightning-Talks für 10. Mai weit
 
 
 # 4. Info-Treff am 12. April 2017
+
+Test-first und SOLID Prinzipien (Dojo von Eduard Ruffert) 
+
+1. Einführung & Voraussetzungen
+2. Wiederholen TDD und test-first, SOLID, Dojo
+3. Klassisches Dojo mit Kata: Tyrepressure, mit Legacy-Code als Untersuchungsgegenstand
+4. Reflektion und Zusammenfassung
+
+Wir waren knapp 20 Besucher und haben nach kurzen Eventorganisation von Eduard Ruffert eine Einführung und Wiederholung für das Kata Tyrepressure bekommen. Die Details:
+
+* [Perzi-Folien für die Einführung und Wiederholung](http://prezi.com/6bmsyn7j5gat/?utm_campaign=share&utm_medium=copy&rc=ex0share)
+* [Der Kata-Code in C++ auf Github](https://github.com/perzonaljezus/ER-Racing-Car-Katas-cmake_version/tree/master/gtest_version/tyrepressure)
+* [Tyrepressure Kata in C++ auf cyber-dojo](http://www.cyber-dojo.org/forker/fork/66DE393660?avatar=buffalo&tag=13)
+* [Tyrepressure Kata auf Emily Bach's GitHub-Seite](https://github.com/emilybache/Racing-Car-Katas)
+* [Audioaufzeichnung Wiederholung](https://github.com/CppUgKa/Treffen/blob/master/Treff3/foo.mp3)
+* [Audioaufzeichnung Reflektion und Zusammenfassung](https://github.com/CppUgKa/Treffen/blob/master/Treff3/barr.mp3)
+
+# 5. Info-Treff am 10. Mai 2017
+
+Lightning-Talks:
+• CMake-Intro (Felix)
+• Testing-Infrastruktur: Test-Struktur, ctest & gtest (David)
+• Static Code-Analysis & Runtime Analysis (Dennis)
+• Fortgeschrittene Template-Programmierung (Florian)
+• ODBC OpenSource-Project mit C++ und Python (Michael)
+• C++ Kuriositäten (Hubert)
+• C++ Roadmap (Robin)
