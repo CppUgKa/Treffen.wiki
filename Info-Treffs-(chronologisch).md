@@ -56,8 +56,8 @@ Wir waren knapp 20 Besucher und haben nach kurzen Eventorganisation von Eduard R
 * [Der Kata-Code in C++ auf Github](https://github.com/perzonaljezus/ER-Racing-Car-Katas-cmake_version/tree/master/gtest_version/tyrepressure)
 * [Tyrepressure Kata in C++ auf cyber-dojo](http://www.cyber-dojo.org/forker/fork/66DE393660?avatar=buffalo&tag=13)
 * [Tyrepressure Kata auf Emily Bach's GitHub-Seite](https://github.com/emilybache/Racing-Car-Katas)
-* [Audioaufzeichnung Wiederholung](https://github.com/CppUgKa/Treffen/blob/master/Treff3/foo.mp3)
-* [Audioaufzeichnung Reflektion und Zusammenfassung](https://github.com/CppUgKa/Treffen/blob/master/Treff3/barr.mp3)
+* [Audioaufzeichnung Wiederholung](https://github.com/CppUgKa/Treffen/blob/master/Treff4/introduction-dojo.mp3)
+* [Audioaufzeichnung Reflektion und Zusammenfassung](https://github.com/CppUgKa/Treffen/blob/master/Treff4/debriefing-dojo.mp3)
 
 # 5. Info-Treff am 10. Mai 2017
 
