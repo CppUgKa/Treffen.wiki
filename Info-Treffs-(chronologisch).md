@@ -61,11 +61,11 @@ Wir waren knapp 20 Besucher und haben nach kurzen Eventorganisation von Eduard R
 
 # 5. Info-Treff am 10. Mai 2017
 
-Lightning-Talks:
-• CMake-Intro (Felix)
-• Testing-Infrastruktur: Test-Struktur, ctest & gtest (David)
-• Static Code-Analysis & Runtime Analysis (Dennis)
-• Fortgeschrittene Template-Programmierung (Florian)
-• ODBC OpenSource-Project mit C++ und Python (Michael)
-• C++ Kuriositäten (Hubert)
-• C++ Roadmap (Robin)
+7 Lightning-Talks (5 - 10 Minuten Vortrag und ca. 5 Minuten Diskussion)
+* CMake-Intro (Felix): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/1_CMake_Felix.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/1_CMake_Felix.mp3)
+* Effektives Testen mit C++ (David): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/2_EffektivesTestenMitCpp_David.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/2_EffektivesTestenMitCpp_David.mp3)
+* Statische und Dynamische Code-Analyse von C++ (Dennis): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/3_Statische%26dynamischeCodeAnalysevonC%2B%2B_Dennis.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/3_Statische%26dynamischeCodeAnalysevonC%2B%2B_Dennis.mp3)
+* Fortgeschrittene Template-Programmierung (Florian): Folien, Audio
+* ODBC OpenSource-Project mit C++ und Python (Michael): Folien, Audio
+* C++ Kuriositäten (Hubert): Folien, Audio
+* C++ Roadmap (Robin): Folien, Audio
