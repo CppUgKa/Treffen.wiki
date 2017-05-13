@@ -64,8 +64,8 @@ Wir waren knapp 20 Besucher und haben nach kurzen Eventorganisation von Eduard R
 7 Lightning-Talks (5 - 10 Minuten Vortrag und ca. 5 Minuten Diskussion)
 * CMake-Intro (Felix): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/1_CMake_Felix.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/1_CMake_Felix.mp3)
 * Effektives Testen mit C++ (David): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/2_EffektivesTestenMitCpp_David.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/2_EffektivesTestenMitCpp_David.mp3)
-* Statische und Dynamische Code-Analyse von C++ (Dennis): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/3_Statische%26dynamischeCodeAnalysevonC%2B%2B_Dennis.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/3_Statische%26dynamischeCodeAnalysevonC%2B%2B_Dennis.mp3)
-* Fortgeschrittene Template-Programmierung (Florian): Folien, Audio
-* ODBC OpenSource-Project mit C++ und Python (Michael): Folien, Audio
-* C++ Kuriositäten (Hubert): Folien, Audio
-* C++ Roadmap (Robin): Folien, Audio
+* Statische und Dynamische Code-Analyse (Dennis): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/3_Statische%26dynamischeCodeAnalysevonC%2B%2B_Dennis.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/3_Statische%26dynamischeCodeAnalysevonC%2B%2B_Dennis.mp3)
+* Fortgeschrittene Template-Programmierung (Florian): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/4_FortgeschritteneTemplatemetaprogrammierung_Florian.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/4_FortgeschritteneTemplatemetaprogrammierung_Florian.mp3)
+* ODBC OpenSource-Project mit C++ und Python (Michael): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/5_turbodbc_Michael.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/5_turbodbc_Michael.mp3)
+* Hidden COW + Regular ELF = Broken Magic (Robert): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/6_HiddenCOWregularELFBroken%20Magic_Robert.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/6_HiddenCOWregularELFBroken%20Magic_Robert.mp3)
+* The C++ Roadmap (Robin): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/7_TheCppRoadmap_Robin.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/7_TheCppRoadmap_Robin.mp3)
