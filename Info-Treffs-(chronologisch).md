@@ -61,7 +61,10 @@ Wir waren knapp 20 Besucher und haben nach kurzen Eventorganisation von Eduard R
 
 # 5. Info-Treff am 10. Mai 2017
 
-7 Lightning-Talks (5 - 10 Minuten Vortrag und ca. 5 Minuten Diskussion)
+Lighning Talks
+
+Wir waren knapp 40 Besucher und hatten 7 Lightning-Talks (5 - 10 Minuten Vortrag und ca. 5 Minuten Diskussion). Die Zeit für die Vorträge und Diskussionen wurde gut genutzt, so dass die Lightning-Talks insgesamt 2 Stunden gefüllt haben. Natürlich haben wir danach noch in lockerer Runde gefachsimpelt. Die Details zu den Lightning-Talks:
+
 * CMake-Intro (Felix): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/1_CMake_Felix.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/1_CMake_Felix.mp3)
 * Effektives Testen mit C++ (David): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/2_EffektivesTestenMitCpp_David.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/2_EffektivesTestenMitCpp_David.mp3)
 * Statische und Dynamische Code-Analyse (Dennis): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/3_Statische%26dynamischeCodeAnalysevonC%2B%2B_Dennis.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/3_Statische%26dynamischeCodeAnalysevonC%2B%2B_Dennis.mp3)
