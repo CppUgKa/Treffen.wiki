@@ -86,17 +86,20 @@ Learning:
 * "Ask the expert" lifeline: Jason Turner 
 * Table Host: RobertS
 
+
 Libraries: 
 * Which libraries/frameworks are most helpful for me, and why? 
 * E.g. boost, gtest, llvm 
 * "Ask the expert" lifeline: Robert Ramey 
 * Table Host: RalfM 
 
+
 Parallelization: 
 * Which features and advantages does C++ offer for parallelization? 
 * E.g. Transactional Memory (N3718), Memory Models, Boost, TBB, OpenMP, Open MPI, CUDA) 
 * "Ask the expert" lifeline: Anthony Williams 
 * Table Host: TimoB
+
 
 Compiler: 
 * How does the compiler help/hinder me? (e.g. performance, optimizations, error messages, options, undefined behavior)  
@@ -108,9 +111,9 @@ Compiler:
 
 Goals of the C++ Word Café:
 
-• information: Each round, the participants will have a fun discussion about a given topic and get an overview with broad information on the topic
-• pool of topics: a rough protocol of the discussion will yield  the topics and aspects our C++ user group is interested in
-• networking: discussing in small groups about a specific topic, you get to know others with the same interest
-• communication and interaction: contrary to presentations, the World Café motivates everyone to discuss and ask questions in a relaxed atmosphere -- whether newbie or expert. This should also affect the culture of our user group in general. 
+* information: Each round, the participants will have a fun discussion about a given topic and get an overview with broad information on the topic
+* pool of topics: a rough protocol of the discussion will yield  the topics and aspects our C++ user group is interested in
+* networking: discussing in small groups about a specific topic, you get to know others with the same interest
+* communication and interaction: contrary to presentations, the World Café motivates everyone to discuss and ask questions in a relaxed atmosphere -- whether newbie or expert. This should also affect the culture of our user group in general. 
 
 Since the World Café is a suitable format to achieve these goals, we are trying to establish it within our user group, similar to unconferences (e.g. SoCraTes). 
