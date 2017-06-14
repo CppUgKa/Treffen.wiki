@@ -85,6 +85,7 @@ Learning:
 * E.g. processes such as TDD/retrospectives, definition of done, static analysis, following clean code developer grades (https://www.slideshare.net/ thomasmentzel/an-introduction-to-clean-code-developer), and learning from books/podcasts/dojos/live-coding/user groups 
 * "Ask the expert" lifeline: Jason Turner 
 * Table Host: RobertS
+* Results of the first three rounds: 
 
 
 Libraries: 
@@ -92,6 +93,7 @@ Libraries:
 * E.g. boost, gtest, llvm 
 * "Ask the expert" lifeline: Robert Ramey 
 * Table Host: RalfM 
+* Results of the first three rounds: 
 
 
 Parallelization: 
@@ -99,18 +101,20 @@ Parallelization:
 * E.g. Transactional Memory (N3718), Memory Models, Boost, TBB, OpenMP, Open MPI, CUDA) 
 * "Ask the expert" lifeline: Anthony Williams 
 * Table Host: TimoB
+* Results of the first three rounds: 
 
 
 Compiler: 
 * How does the compiler help/hinder me? (e.g. performance, optimizations, error messages, options, undefined behavior)  
 * "Ask the expert" lifeline: Walter Bright 
 * Table Host: AndreasZ
+* Results of the first three rounds: 
 
 
 -------------
+Details:
 
 Goals of the C++ Word Café:
-
 * information: Each round, the participants will have a fun discussion about a given topic and get an overview with broad information on the topic
 * pool of topics: a rough protocol of the discussion will yield  the topics and aspects our C++ user group is interested in
 * networking: discussing in small groups about a specific topic, you get to know others with the same interest
