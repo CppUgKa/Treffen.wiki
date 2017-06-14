@@ -72,3 +72,41 @@ Wir waren knapp 40 Besucher und hatten 7 Lightning-Talks (5 - 10 Minuten Vortrag
 * ODBC OpenSource-Project mit C++ und Python (Michael): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/5_turbodbc_Michael.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/5_turbodbc_Michael.mp3)
 * Hidden COW + Regular ELF = Broken Magic (Robert): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/6_HiddenCOWregularELFBroken%20Magic_Robert.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/6_HiddenCOWregularELFBroken%20Magic_Robert.mp3)
 * The C++ Roadmap (Robin): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/7_TheCppRoadmap_Robin.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/7_TheCppRoadmap_Robin.mp3), [bfilipek's C++17RefCard](http://eepurl.com/cyycFz)
+
+
+# 6. Meeting: C++ World Café
+
+In the World Café format, small groups of 4-5 people sit together at a table to discuss for 20-30 minutes about a given question, noting down their findings. This constitutes a round, with 3-6 rounds in total. All but each table's host switch tables each round, and the table host introduces the topic and previous findings to the new-comers. Each table discusses a different question.   
+
+Our questions for a table:
+
+Learning: How can I become a better C++ developer? 
+E.g. processes such as TDD/retrospectives, definition of done, static analysis, following clean code developer grades (https://www.slideshare.net/ thomasmentzel/an-introduction-to-clean-code-developer), and learning from books/podcasts/dojos/live-coding/user groups 
+"Ask the expert" lifeline: Jason Turner 
+Table Host: RobertS
+
+Libraries: Which libraries/frameworks are most helpful for me, and why? 
+E.g. boost, gtest, llvm 
+"Ask the expert" lifeline: Robert Ramey 
+Table Host: RalfM 
+
+Parallelization: Which features and advantages does C++ offer for parallelization? 
+E.g. Transactional Memory (N3718), Memory Models, Boost, TBB, OpenMP, Open MPI, CUDA) 
+"Ask the expert" lifeline: Anthony Williams 
+Table Host: TimoB
+
+Compiler: How does the compiler help/hinder me? (e.g. performance, optimizations, error messages, options, undefined behavior)  
+"Ask the expert" lifeline: Walter Bright 
+Table Host: AndreasZ
+
+
+-------------
+
+Goals of the C++ Word Café:
+
+• information: Each round, the participants will have a fun discussion about a given topic and get an overview with broad information on the topic
+• pool of topics: a rough protocol of the discussion will yield  the topics and aspects our C++ user group is interested in
+• networking: discussing in small groups about a specific topic, you get to know others with the same interest
+• communication and interaction: contrary to presentations, the World Café motivates everyone to discuss and ask questions in a relaxed atmosphere -- whether newbie or expert. This should also affect the culture of our user group in general. 
+
+Since the World Café is a suitable format to achieve these goals, we are trying to establish it within our user group, similar to unconferences (e.g. SoCraTes). 
