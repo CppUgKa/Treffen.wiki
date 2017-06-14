@@ -80,24 +80,28 @@ In the World Café format, small groups of 4-5 people sit together at a table to
 
 Our questions for a table:
 
-Learning: How can I become a better C++ developer? 
-E.g. processes such as TDD/retrospectives, definition of done, static analysis, following clean code developer grades (https://www.slideshare.net/ thomasmentzel/an-introduction-to-clean-code-developer), and learning from books/podcasts/dojos/live-coding/user groups 
-"Ask the expert" lifeline: Jason Turner 
-Table Host: RobertS
+Learning: 
+* How can I become a better C++ developer? 
+* E.g. processes such as TDD/retrospectives, definition of done, static analysis, following clean code developer grades (https://www.slideshare.net/ thomasmentzel/an-introduction-to-clean-code-developer), and learning from books/podcasts/dojos/live-coding/user groups 
+* "Ask the expert" lifeline: Jason Turner 
+* Table Host: RobertS
 
-Libraries: Which libraries/frameworks are most helpful for me, and why? 
-E.g. boost, gtest, llvm 
-"Ask the expert" lifeline: Robert Ramey 
-Table Host: RalfM 
+Libraries: 
+* Which libraries/frameworks are most helpful for me, and why? 
+* E.g. boost, gtest, llvm 
+* "Ask the expert" lifeline: Robert Ramey 
+* Table Host: RalfM 
 
-Parallelization: Which features and advantages does C++ offer for parallelization? 
-E.g. Transactional Memory (N3718), Memory Models, Boost, TBB, OpenMP, Open MPI, CUDA) 
-"Ask the expert" lifeline: Anthony Williams 
-Table Host: TimoB
+Parallelization: 
+* Which features and advantages does C++ offer for parallelization? 
+* E.g. Transactional Memory (N3718), Memory Models, Boost, TBB, OpenMP, Open MPI, CUDA) 
+* "Ask the expert" lifeline: Anthony Williams 
+* Table Host: TimoB
 
-Compiler: How does the compiler help/hinder me? (e.g. performance, optimizations, error messages, options, undefined behavior)  
-"Ask the expert" lifeline: Walter Bright 
-Table Host: AndreasZ
+Compiler: 
+* How does the compiler help/hinder me? (e.g. performance, optimizations, error messages, options, undefined behavior)  
+* "Ask the expert" lifeline: Walter Bright 
+* Table Host: AndreasZ
 
 
 -------------
