@@ -127,12 +127,25 @@ Since the World Café is a suitable format to achieve these goals, we are trying
 
 Git Internals (Live-Gitting von Christoph Haefner)
 
-In this session I give an interactive explanation of the Git Object Database. We will explore the different kind of Git objects, how they are stored and the plumbing commands to interact with them. Similar to live-coding, this will all be done live and visualized by my tool gitviz (https://www.npmjs.com/package/gitviz), for easier understanding.
+Der erste, kürzere Teil war eine strukturierte Präsentation, enthielt aber schon Live-Gitting, d.h. Christoph hat live git-Befehle verwendet und mit seinem Tool [gitviz](https://www.npmjs.com/package/gitviz) visualisiert:
 
-1. Einführung & Voraussetzungen
-2. Wiederholen TDD und test-first, SOLID, Dojo
-3. Klassisches Dojo mit Kata: Tyrepressure, mit Legacy-Code als Untersuchungsgegenstand
-4. Reflektion und Zusammenfassung
+1. blobs and trees
+2. commits
+3. refs, HEAD
+4. tags
+5. storing data
 
-Wir waren knapp 50 Besucher, wobei ca. 1/3 nicht C++-Entwickler waren, denn der Vortrag war sprachagnostisch. Trotzdem haben wir ab 22 Uhr noch in lockerer Runde gefachsimpelt. Der Vortrag wurde aufgezeichnet: [Live Gitting Youtube Video]( https://www.youtube.com/watch?v=D3eGm4fujoE) (Danke an Herrn Axel Fischer), und als reines Audio mit verständlicheren Besucherkommentaren. 
+Im zweiten, längeren Teil hat Christoph interaktiv mit den Besuchern live-gitting betrieben, über:
 
+1. stop commit mid-air
+2. mess with tree objects to create recursion
+3. detached HEAD, gc, git packs
+4. octo merge
+5. second origin, git add, git reset HEAD
+6. staging 
+7. stash
+8. git fsck
+
+Wir waren knapp 50 Besucher, wobei ca. 1/3 nicht C++-Entwickler waren, denn der Vortrag war sprachagnostisch. Trotzdem haben wir ab 22 Uhr noch in lockerer Runde gefachsimpelt. Der Vortrag wurde aufgezeichnet: 
+* [Live Gitting Youtube Video]( https://www.youtube.com/watch?v=D3eGm4fujoE) (Danke an Herrn Axel Fischer)
+* reines Audio, mit verständlicheren Besucherkommentaren. 
