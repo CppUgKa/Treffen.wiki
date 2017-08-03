@@ -121,3 +121,18 @@ Goals of the C++ Word Café:
 * communication and interaction: contrary to presentations, the World Café motivates everyone to discuss and ask questions in a relaxed atmosphere -- whether newbie or expert. This should also affect the culture of our user group in general. 
 
 Since the World Café is a suitable format to achieve these goals, we are trying to establish it within our user group, similar to unconferences (e.g. SoCraTes). 
+
+
+# 7. Info-Treff am 12. Juli 2017
+
+Git Internals (Live-Gitting von Christoph Haefner)
+
+In this session I give an interactive explanation of the Git Object Database. We will explore the different kind of Git objects, how they are stored and the plumbing commands to interact with them. Similar to live-coding, this will all be done live and visualized by my tool gitviz (https://www.npmjs.com/package/gitviz), for easier understanding.
+
+1. Einführung & Voraussetzungen
+2. Wiederholen TDD und test-first, SOLID, Dojo
+3. Klassisches Dojo mit Kata: Tyrepressure, mit Legacy-Code als Untersuchungsgegenstand
+4. Reflektion und Zusammenfassung
+
+Wir waren knapp 50 Besucher, wobei ca. 1/3 nicht C++-Entwickler waren, denn der Vortrag war sprachagnostisch. Trotzdem haben wir ab 22 Uhr noch in lockerer Runde gefachsimpelt. Der Vortrag wurde aufgezeichnet: [Live Gitting Youtube Video]( https://www.youtube.com/watch?v=D3eGm4fujoE) (Danke an Herrn Axel Fischer), und als reines Audio mit verständlicheren Besucherkommentaren. 
+
