@@ -148,4 +148,4 @@ Im zweiten, längeren Teil hat Christoph interaktiv mit den Besuchern live-gitti
 
 Wir waren knapp 50 Besucher, wobei ca. 1/3 nicht C++-Entwickler waren, denn der Vortrag war sprachagnostisch. Trotzdem haben wir ab 22 Uhr noch in lockerer Runde gefachsimpelt. Der Vortrag wurde aufgezeichnet: 
 * [Live Gitting Youtube Video]( https://www.youtube.com/watch?v=D3eGm4fujoE) (Danke an Herrn Axel Fischer)
-* reines Audio, mit verständlicheren Besucherkommentaren. 
+* [Live-Gitting Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff7/AudioMitBesucherkommentaren.mp3). 
