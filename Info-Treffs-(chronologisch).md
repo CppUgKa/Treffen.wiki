@@ -156,6 +156,5 @@ Wir waren knapp 50 Besucher, wobei ca. 1/3 nicht C++-Entwickler waren, denn der 
 A Tale of Two Languages (Vortrag von Marius Elvert)
 
 Wir waren 20 Besucher und haben nach einer kurzen C++ UG KA-Retrospektive von Marius die Geschichte vom Application-Mode-Entwickler Bob und Library-Mode-Entwickler Tim erzählt bekommen. Damit hat er uns einen Weg aufgezeigt, um die Komplexität der häufig relativ unproduktiven und schwer zu erlernenden Sprache C++ zu bändigen. Somit können wir sowohl bei kleinen, kurzen Projekten schnell ans Ziel kommen, wie auch bei umfangreichen und langen Projekten erfolgreich weiterentwickeln. Die Details:
-* [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff8/ATaleOfTwoLanguages.pdf)
-* [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff8/ATaleOfTwoLanguages_AbFolie7.mp3)
-*
+* [Folien als pdf](https://github.com/CppUgKa/Treffen/blob/master/Treff8/ATaleOfTwoLanguages.pdf)
+* [Audioaufzeichnung des Vortrags (ab Folie 7) und der anschließenden Diskussion](https://github.com/CppUgKa/Treffen/blob/master/Treff8/ATaleOfTwoLanguages_AbFolie7.mp3)
