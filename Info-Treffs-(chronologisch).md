@@ -89,7 +89,7 @@ Bei unserem C++ World Café haben wir 4 Runden lang kleine Tisch-Gruppen gebilde
 4) Compiler: Wie unterstützt mich der Compiler, wie behindert er mich? 
    Guru: Walter Bright
 
-Die Details und das Bild-, Audio- und Video-Material gibt es [in einem ausführlichen Blogartikel](https://redd.it/70ca1t).
+Wir waren 23 Besucher, die Moderatoren waren Andreas, Ralf, Robert und Timo. Die Details und das Bild-, Audio- und Video-Material gibt es [in einem ausführlichen Blogartikel](https://redd.it/70ca1t).
 
 # 7. Info-Treff am 12. Juli 2017
 
