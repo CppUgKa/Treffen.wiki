@@ -74,54 +74,22 @@ Wir waren knapp 40 Besucher und hatten 7 Lightning-Talks (5 - 10 Minuten Vortrag
 * The C++ Roadmap (Robin): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff5/7_TheCppRoadmap_Robin.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff5/7_TheCppRoadmap_Robin.mp3), [bfilipek's C++17RefCard](http://eepurl.com/cyycFz)
 
 
-# 6. Meeting: C++ World Café
+# 6. Info-Treff am 14. Juni 2017
 
-In the World Café format, small groups of 4-5 people sit together at a table to discuss for 20-30 minutes about a given question, noting down their findings. This constitutes a round, with 3-6 rounds in total. All but each table's host switch tables each round, and the table host introduces the topic and previous findings to the new-comers. Each table discusses a different question.   
+C++ World Café
 
-Our questions for a table:
+Bei unserem C++ World Café haben wir 4 Runden lang kleine Tisch-Gruppen gebildet. In der letzten Runde hat sich je ein C++-Guru via Skype dazugeschalten. Jede Runde dauerte ca. 30 Minuten, pro Tisch haben wir über eine andere Frage diskutiert:
 
-Learning: 
-* How can I become a better C++ developer? 
-* E.g. processes such as TDD/retrospectives, definition of done, static analysis, following clean code developer grades (https://www.slideshare.net/ thomasmentzel/an-introduction-to-clean-code-developer), and learning from books/podcasts/dojos/live-coding/user groups 
-* "Ask the expert" lifeline: Jason Turner 
-* Table Host: RobertS
-* Results of the first three rounds: 
+1) Lernen: Wie kann ich ein besserer C++-Entwickler werden?
+   Guru: Jason Turner
+2) Bibliotheken: Welche Bibliotheken/Frameworks helfen mir, und wie?
+   Guru: Robert Ramey
+3) Parallelisierung: Welche Unterstützung und Vorteile bietet C++ für die Parallelisierung?
+   Guru:  Anthony Williams
+4) Compiler: Wie unterstützt mich der Compiler, wie behindert er mich? 
+   Guru: Walter Bright
 
-
-Libraries: 
-* Which libraries/frameworks are most helpful for me, and why? 
-* E.g. boost, gtest, llvm 
-* "Ask the expert" lifeline: Robert Ramey 
-* Table Host: RalfM 
-* Results of the first three rounds: 
-
-
-Parallelization: 
-* Which features and advantages does C++ offer for parallelization? 
-* E.g. Transactional Memory (N3718), Memory Models, Boost, TBB, OpenMP, Open MPI, CUDA) 
-* "Ask the expert" lifeline: Anthony Williams 
-* Table Host: TimoB
-* Results of the first three rounds: 
-
-
-Compiler: 
-* How does the compiler help/hinder me? (e.g. performance, optimizations, error messages, options, undefined behavior)  
-* "Ask the expert" lifeline: Walter Bright 
-* Table Host: AndreasZ
-* Results of the first three rounds: 
-
-
--------------
-Details:
-
-Goals of the C++ Word Café:
-* information: Each round, the participants will have a fun discussion about a given topic and get an overview with broad information on the topic
-* pool of topics: a rough protocol of the discussion will yield  the topics and aspects our C++ user group is interested in
-* networking: discussing in small groups about a specific topic, you get to know others with the same interest
-* communication and interaction: contrary to presentations, the World Café motivates everyone to discuss and ask questions in a relaxed atmosphere -- whether newbie or expert. This should also affect the culture of our user group in general. 
-
-Since the World Café is a suitable format to achieve these goals, we are trying to establish it within our user group, similar to unconferences (e.g. SoCraTes). 
-
+Die Details und das Bild-, Audio- und Video-Material gibt es [in einem ausführlichen Blogartikel](https://redd.it/70ca1t).
 
 # 7. Info-Treff am 12. Juli 2017
 
@@ -147,7 +115,7 @@ Im zweiten, längeren Teil hat Christoph interaktiv mit den Besuchern live-gitti
 8. git fsck
 
 Wir waren knapp 50 Besucher, wobei ca. 1/3 nicht C++-Entwickler waren, denn der Vortrag war sprachagnostisch. Trotzdem haben wir ab 22 Uhr noch in lockerer Runde gefachsimpelt. Der Vortrag wurde aufgezeichnet: 
-* [Live Gitting Youtube Video]( https://www.youtube.com/watch?v=D3eGm4fujoE) (Danke an Herrn Axel Fischer)
+* [Live Gitting Youtube Video](https://www.youtube.com/watch?v=D3eGm4fujoE) (Danke an Herrn Axel Fischer)
 * [Live-Gitting Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff7/AudioMitBesucherkommentaren.mp3). 
 
 
