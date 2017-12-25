@@ -126,3 +126,20 @@ A Tale of Two Languages (Vortrag von Marius Elvert)
 Wir waren 20 Besucher und haben nach einer kurzen C++ UG KA-Retrospektive von Marius die Geschichte vom Application-Mode-Entwickler Bob und Library-Mode-Entwickler Tim erzählt bekommen. Damit hat er uns einen Weg aufgezeigt, um die Komplexität der häufig relativ unproduktiven und schwer zu erlernenden Sprache C++ zu bändigen. Somit können wir sowohl bei kleinen, kurzen Projekten schnell ans Ziel kommen, wie auch bei umfangreichen und langen Projekten erfolgreich weiterentwickeln. Die Details:
 * [Folien als pdf](https://github.com/CppUgKa/Treffen/blob/master/Treff8/ATaleOfTwoLanguages.pdf)
 * [Audioaufzeichnung des Vortrags (ab Folie 7) und der anschließenden Diskussion](https://github.com/CppUgKa/Treffen/blob/master/Treff8/ATaleOfTwoLanguages_AbFolie7.mp3)
+
+# 9. Info-Treff am 13. September 2017
+
+Boost -- Power to the People (Vortrag von Dr. Rüdiger Berlich)
+
+Wir waren ca. 20 Besucher und haben .... Die Details:
+* [Folien als pdf](https://github.com/CppUgKa/Treffen/blob/master/Treff9/)
+* [Audioaufzeichnung des Vortrags und der anschließenden Diskussion](https://github.com/CppUgKa/Treffen/blob/master/Treff9/Boost_PowerToThePeople.mp3)
+
+
+# 10. Info-Treff am 11. Oktober 2017
+
+Free Your Functions! (Vortrag von Dr. Klaus Iglberger)
+
+Wir waren ca. 25 Besucher und haben uns von Klaus erläutern lassen, warum freie Funktionen in C++ i.A. besser sind als Member-Funktionen. Dabei wurden folgende Aspekte betrachtet: Kohäsion, Flexibilität, Erweiterbarkeit, Kapselung, Testbarkeit, und Performance. Es stellt sich heraus, dass freie Funktionen unter diesen Aspekten für objektorientierte Programmierung vorteilhaft sind. Klaus hat den Vortrag auch u.a. auf der CppCon2017 gehalten, wozu es folgende Details gibt:
+* [Folien als pdf](https://github.com/CppCon/CppCon2017/blob/master/Presentations/Free%20Your%20Functions/Free%20Your%20Functions%20-%20Klaus%20Iglberger%20-%20CppCon%202017.pdf)
+* [Video-Aufzeichnung des Vortrags mit anschließender kurzen Diskussion](https://github.com/CppUgKa/Treffen/blob/master/Treff9/Boost_PowerToThePeople.mp3)
