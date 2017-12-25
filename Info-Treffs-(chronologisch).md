@@ -143,3 +143,22 @@ Free Your Functions! (Vortrag von Dr. Klaus Iglberger)
 Wir waren ca. 25 Besucher und haben uns von Klaus erläutern lassen, warum freie Funktionen in C++ i.A. besser sind als Member-Funktionen. Dabei wurden folgende Aspekte betrachtet: Kohäsion, Flexibilität, Erweiterbarkeit, Kapselung, Testbarkeit, und Performance. Es stellt sich heraus, dass freie Funktionen unter diesen Aspekten für objektorientierte Programmierung vorteilhaft sind. Klaus hat den Vortrag auch u.a. auf der CppCon2017 gehalten, wozu es folgende Details gibt:
 * [Folien als pdf](https://github.com/CppCon/CppCon2017/blob/master/Presentations/Free%20Your%20Functions/Free%20Your%20Functions%20-%20Klaus%20Iglberger%20-%20CppCon%202017.pdf)
 * [Video-Aufzeichnung des Vortrags mit anschließender kurzen Diskussion](https://github.com/CppUgKa/Treffen/blob/master/Treff9/Boost_PowerToThePeople.mp3)
+
+# 11. Info-Treff am 15. November 2017
+
+Rust & C++: von einander lernen (Livecoding, R. Freyler, 3. Mi!)
+
+Wir waren knapp 30 Besucher und .... Details:
+* Folien
+* Audio
+
+# 12. Info-Treff am 13. Dezember 2017
+
+Vertiefung Test-Driven Development (CodeDojo von Dr. M. König)
+
+Wir waren ca. 15 Besucher und .... Details:
+* Folien
+* Cheat Sheet
+* Musterlösung auf Github
+* Audio Intro
+* Audio Musterlösung
