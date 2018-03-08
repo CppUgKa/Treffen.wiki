@@ -162,3 +162,11 @@ Wir waren ca. 15 Besucher und .... Details:
 * Musterlösung auf Github
 * Audio Intro
 * Audio Musterlösung
+
+# 14. Info-Treff am 14. Februar 2018
+
+Connect both Qt Worlds: C++ and QML (Workshop von Michael Bätzner)
+
+Wir waren ca. 30 Besucher, manche mit Laptop um die Beispiele selbst nachzuvollziehen. Michael Bätzner hat uns aus der Stuttgarter Qt Usergroup besucht. Details:
+* Folien
+* [Youtube-Video](https://www.youtube.com/watch?v=e_8cGHjBxok) (Danke an Herrn Axel Fischer)
