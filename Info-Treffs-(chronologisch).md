@@ -163,6 +163,14 @@ Wir waren ca. 15 Besucher und .... Details:
 * Audio Intro
 * Audio Musterlösung
 
+# 13. Info-Treff am 10. Januar 2018
+
+Abstractions: From C over C++ to D (Vortrag von Andreas Zwinkau)
+
+Wir waren ca. 25 Besucher und haben Andreas Vortrag mit Fantasy-Einlage gelauscht. Details:
+* Folien
+* Audio-Aufzeichnung
+
 # 14. Info-Treff am 14. Februar 2018
 
 Connect both Qt Worlds: C++ and QML (Workshop von Michael Bätzner)
