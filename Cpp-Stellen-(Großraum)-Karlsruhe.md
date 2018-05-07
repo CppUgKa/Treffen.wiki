@@ -8,3 +8,4 @@ In Karlsruhe
 Großraum Karlsruhe
 * SAP (Walldorf): https://jobs.sap.com/job/WalldorfSt_-Leon-Rot-C%2B%2B-%28Senior%29-Developer-for-SAP-HANA-Job-BW/436746101/?locale=en_US
 * Uniserv (Pforzheim): https://www.uniserv.com/unternehmen/jobs/stellenangebote/
+* AUVESY. (Landau): https://www.versiondog.de/senior-developer-c-w-m.html
