@@ -12,6 +12,9 @@ https://app.oreilly.com/partner/center/
 [Cloud9 for Education](https://c9.io/team/new?plan=School) 
 - Each member in [Team C++ UG KA](https://c9.io/teamcppugka) can signup without credit card and gets a private Cloud9 workspace and ∞ community workspaces. 
 
+[Entwicklertag Karlsruhe](https://www.conftool.net/entwicklertag2018/)
+Mitglieder der C++ User Group können gerne den Registrierungscode „mitglied_usergroup“ verwenden und vom 10% Rabatt profitieren. 
+
 https://cppcon.org/sponsors/
 - for marketing
 
