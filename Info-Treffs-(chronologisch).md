@@ -178,3 +178,35 @@ Connect both Qt Worlds: C++ and QML (Workshop von Michael Bätzner)
 Wir waren ca. 30 Besucher, manche mit Laptop um die Beispiele selbst nachzuvollziehen. Michael Bätzner hat uns aus der Stuttgarter Qt Usergroup besucht. Details:
 * Folien
 * [Youtube-Video](https://www.youtube.com/watch?v=e_8cGHjBxok) (Danke an Herrn Axel Fischer)
+
+# 15. Info-Treff am 14. März 2018
+
+Autoektorisierung in C++ (Vortrag von Felix Kutzner)
+
+Wir waren ca. 40 Besucher.... Details:
+* Folien
+* Audio-Aufzeichnung
+
+# 16. Info-Treff am 11. April 2018
+
+C++20: Änderungen und Neuigkeiten (Vortrag von Nicolas Lesser)
+
+Wir waren ca. 30 Besucher.... Details:
+* Folien
+* [Youtube-Video](https://www.youtube.com/watch?v=fe8moyJ0Yc4) (Danke an Herrn Axel Fischer)
+
+# 17. Info-Treff am 9. Mai 2018
+
+Best Practices für Gleichzeitigkeit (Vortrag von Rainer Grimm)
+
+Wir waren über 40 Besucher.... Details:
+* Folien
+* [Youtube-Video](https://www.youtube.com/watch?v=qbEtrlq8SJQ) (Danke an Herrn Axel Fischer)
+
+# 18. Info-Treff am 13. Juni 2018
+
+Von UB zu RCE: C++ Memory Safety aus Angreifersicht (Vortrag und Exploit-Demo von Niklas Baumstark)
+
+Wir waren über 50 Besucher.... Details:
+* Folien
+* [Youtube-Video]() (Danke an Herrn Axel Fischer)
