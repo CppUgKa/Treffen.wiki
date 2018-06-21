@@ -149,9 +149,8 @@ Wir waren ca. 25 Besucher und haben uns von Klaus erläutern lassen, warum freie
 Rust & C++: von einander lernen (Livecoding, R. Freyler, 3. Mi!)
 
 Wir waren knapp 30 Besucher und .... Details:
-* Folien
-* Audio
-
+* [Folien als pdf](https://github.com/CppUgKa/Treffen/blob/master/Treff11/RustAndCpp.pdf)
+* [Audio-Aufzeichnung des Vortrags](https://github.com/CppUgKa/Treffen/blob/master/Treff11/VortragSmall.mp3), [Audio-Aufzeichnung des Livecodings](https://github.com/CppUgKa/Treffen/blob/master/Treff11/Livecoding.mp3), 
 # 12. Info-Treff am 13. Dezember 2017
 
 Vertiefung Test-Driven Development (CodeDojo von Dr. M. König)
