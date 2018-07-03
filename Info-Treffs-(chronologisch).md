@@ -206,6 +206,7 @@ Wir waren über 40 Besucher.... Details:
 
 Von UB zu RCE: C++ Memory Safety aus Angreifersicht (Vortrag und Exploit-Demo von Niklas Baumstark)
 
-Wir waren über 50 Besucher.... Details:
-* Folien
-* [Youtube-Video]() (Danke an Herrn Axel Fischer)
+Wir waren über 50 Besucher und haben dem Vortrag gelauscht, fleissig mitdiskutiert und dann die informative und unterhaltsame Exploit-Demo genossen. Details:
+* [Folien]()
+* [Youtube-Video](https://youtu.be/g58TO-OjL0Y) (Danke an Herrn Axel Fischer)
+* [Code und Erklärung zur Exploit-Demo](https://github.com/niklasb/ub-to-rce)
