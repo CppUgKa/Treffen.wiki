@@ -6,6 +6,7 @@ In Karlsruhe
 
 
 Großraum Karlsruhe
+* AUVESY. (Landau): https://www.versiondog.de/senior-developer-c-w-m.html
+* ITK-Engineering (Rülzheim): https://www.itk-karriere.de/en/job-offers/?search_keywords=&filter_by_taetigkeit=it&filter_by_standorte=ruelzheim&filter_job_type%5B%5D=#s=1
 * SAP (Walldorf): https://jobs.sap.com/job/WalldorfSt_-Leon-Rot-C%2B%2B-%28Senior%29-Developer-for-SAP-HANA-Job-BW/436746101/?locale=en_US
 * Uniserv (Pforzheim): https://www.uniserv.com/unternehmen/jobs/stellenangebote/
-* AUVESY. (Landau): https://www.versiondog.de/senior-developer-c-w-m.html
