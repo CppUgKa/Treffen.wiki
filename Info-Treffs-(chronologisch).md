@@ -212,33 +212,32 @@ Wir waren über 50 Besucher und haben dem Vortrag gelauscht, fleissig mitdiskuti
 * [Code und Erklärung zur Exploit-Demo](https://github.com/niklasb/ub-to-rce)
 
 
-# 19. Info-Treff am 12. Dezember 2018
+# 19. Info-Treff am 11. Juli 2018
 
-Fuzzing in C++ (Vortrag von Birk Kauer)
+Mäxle Multiplayer Programming Game (Moderiert von Christoph Häfner)
 
-Wir waren ca  Besucher und .... Details:
+Wir waren ca 12 Besucher und .... Details:
+* [Folien]()
+* [Code](https://github.com/)
+
+
+# 20. Info-Treff am 8. Oktober 2018
+
+C++ im Embedded-Medizingerät – Lohnt der Einsatz im Mikrocontoller-System? (Vortrag von Florian Müller)
+
+Wir waren ca. 40 Besucher und .... Details:
 * [Folien]()
 * [Youtube-Video]() (Danke an Herrn Axel Fischer)
 * [Code](https://github.com/)
 
 
-# 20. Info-Treff am 12. Dezember 2018
+# 21. Info-Treff am 12. September 2018
 
-Fuzzing in C++ (Vortrag von Birk Kauer)
+Boost.Spirit -- Parsing Structured Text with C++ (Tutorial von Timo Bingmann)
 
-Wir waren ca  Besucher und .... Details:
+Wir waren ca. 30 Besucher und haben dem Tutorial in Form eines Vortrags und Live-Codings gelauscht. Details:
 * [Folien]()
-* [Youtube-Video]() (Danke an Herrn Axel Fischer)
-* [Code](https://github.com/)
-
-
-# 21. Info-Treff am 12. Dezember 2018
-
-Fuzzing in C++ (Vortrag von Birk Kauer)
-
-Wir waren ca  Besucher und .... Details:
-* [Folien]()
-* [Youtube-Video]() (Danke an Herrn Axel Fischer)
+* [Youtube-Video](https://youtu.be/gYAheppw73U) (Danke an Herrn Axel Fischer)
 * [Code](https://github.com/)
 
 
