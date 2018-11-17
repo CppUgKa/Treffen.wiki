@@ -210,3 +210,60 @@ Wir waren über 50 Besucher und haben dem Vortrag gelauscht, fleissig mitdiskuti
 * [Folien]()
 * [Youtube-Video](https://youtu.be/g58TO-OjL0Y) (Danke an Herrn Axel Fischer)
 * [Code und Erklärung zur Exploit-Demo](https://github.com/niklasb/ub-to-rce)
+
+
+# 19. Info-Treff am 12. Dezember 2018
+
+Fuzzing in C++ (Vortrag von Birk Kauer)
+
+Wir waren ca  Besucher und .... Details:
+* [Folien]()
+* [Youtube-Video]() (Danke an Herrn Axel Fischer)
+* [Code](https://github.com/)
+
+
+# 20. Info-Treff am 12. Dezember 2018
+
+Fuzzing in C++ (Vortrag von Birk Kauer)
+
+Wir waren ca  Besucher und .... Details:
+* [Folien]()
+* [Youtube-Video]() (Danke an Herrn Axel Fischer)
+* [Code](https://github.com/)
+
+
+# 21. Info-Treff am 12. Dezember 2018
+
+Fuzzing in C++ (Vortrag von Birk Kauer)
+
+Wir waren ca  Besucher und .... Details:
+* [Folien]()
+* [Youtube-Video]() (Danke an Herrn Axel Fischer)
+* [Code](https://github.com/)
+
+
+# 22. Info-Treff am 10. Oktober 2018
+
+TDD mit Googlemock (Dojo von Michael König)
+
+Wir waren ca 14 Besucher und haben versucht, im strengen TDD-Zyklus und sauberem Mocking einen Server für Zeitmessungen zu testen. Details:
+* [Folien]()
+* [Code](https://github.com/)
+
+
+# 23. Info-Treff am 7. November 2018
+
+Imperative Calisthenics (Workshop von Marius Elvert)
+
+Wir waren ca. 16 Besucher und haben über 3 iterationen versucht, minesweeper zu implementieren ohne OOP und mit vielen weiteren  Einschränkungen. Details:
+* [Folien]()
+* [Code](https://github.com/)
+
+# 24. Info-Treff am 12. Dezember 2018
+
+Fuzzing in C++ (Vortrag von Birk Kauer)
+
+Wir waren ca  Besucher und .... Details:
+* [Folien]()
+* [Youtube-Video]() (Danke an Herrn Axel Fischer)
+* [Code](https://github.com/)
