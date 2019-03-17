@@ -266,3 +266,25 @@ Wir waren ca  Besucher und .... Details:
 * [Folien]()
 * [Youtube-Video]() (Danke an Herrn Axel Fischer)
 * [Code](https://github.com/)
+
+
+# 25. Info-Treff am 9. Januar 2019
+
+Lightning-Talks 
+
+* Concepts in C++20 (Felix): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff25/ConceptsInCpp20_Felix.pdf)
+* Compiler-Explorer (Andre): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff25/CompilerExplorer_Andre.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff25/CompilerExplorer_Andre.mp3)
+* Polymorphic Input Iterators (David): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff25/PolymorphicInputIterators_David.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff25/PolymorphicInputIterators_David.mp3)
+* Die Größe von Strings (Max): [Folien](https://github.com/FSMaxB/cpp-ug-karlsruhe-lightning-talk-stringlaenge), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff25/Stringlaenge_Max.mp3)
+* Die Git Object Database (Max): [Tafelanschrieb](https://github.com/CppUgKa/Treffen/blob/master/Treff25/DieGitObjectDatabase_Max.jpg), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff25/DieGitObjectDatabase_Max.mp3)
+* Leak freedom in C++(98/Qt) (Maxim): [Folien](https://github.com/CppUgKa/Treffen/tree/master/Treff25/LeakFreeCppQt)
+* Voll normal! (Marius): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff25/VollNormal_Marius.mp3), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff25/VollNormal_Marius.mp3)
+
+
+# 26. Info-Treff am 9. Januar 2019 (zusammen mit der Functional Programmers Usergroup Karlsruhe)
+
+Futures
+
+* [Folien]()
+* [Youtube-Video]() (Danke an Herrn Axel Fischer)
+* [Code](https://github.com/)
