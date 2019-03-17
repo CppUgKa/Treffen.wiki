@@ -281,10 +281,12 @@ Lightning-Talks
 * Voll normal! (Marius): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff25/VollNormal_Marius.mp3), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff25/VollNormal_Marius.mp3)
 
 
-# 26. Info-Treff am 9. Januar 2019 (zusammen mit der Functional Programmers Usergroup Karlsruhe)
+# 26. Info-Treff am 13. Februar 2019 
 
-Futures
+Advanced Futures and Promises in C++ (Vortrag von Tamino Dauth)
+
+Die Veranstaltung war zusammen mit der Functional Programmers Usergroup Karlsruhe.
 
 * [Folien]()
-* [Youtube-Video]() (Danke an Herrn Axel Fischer)
-* [Code](https://github.com/)
+* [Youtube-Video](https://www.youtube.com/watch?v=T5P1CT2J_XI&list=PLfk0Dfh13pBMYw0d5kKxi3eQOE3XK4Hiq&index=8) (Danke an Herrn Axel Fischer)
+* [Article](www.home.hs-karlsruhe.de/~suma0002/publications/advanced-futures-promises-cpp.pdf)
