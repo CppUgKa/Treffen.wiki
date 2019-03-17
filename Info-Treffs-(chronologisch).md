@@ -278,7 +278,7 @@ Lightning-Talks
 * Die Größe von Strings (Max): [Folien](https://github.com/FSMaxB/cpp-ug-karlsruhe-lightning-talk-stringlaenge), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff25/Stringlaenge_Max.mp3)
 * Die Git Object Database (Max): [Tafelanschrieb](https://github.com/CppUgKa/Treffen/blob/master/Treff25/DieGitObjectDatabase_Max.jpg), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff25/DieGitObjectDatabase_Max.mp3)
 * Leak freedom in C++(98/Qt) (Maxim): [Folien](https://github.com/CppUgKa/Treffen/tree/master/Treff25/LeakFreeCppQt)
-* Voll normal! (Marius): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff25/VollNormal_Marius.mp3), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff25/VollNormal_Marius.mp3)
+* Voll normal! (Marius): [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff25/VollNormal_Marius.pdf), [Audio](https://github.com/CppUgKa/Treffen/blob/master/Treff25/VollNormal_Marius.mp3)
 
 
 # 26. Info-Treff am 13. Februar 2019 
