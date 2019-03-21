@@ -226,9 +226,9 @@ Wir waren ca 12 Besucher und .... Details:
 C++ im Embedded-Medizingerät – Lohnt der Einsatz im Mikrocontoller-System? (Vortrag von Florian Müller)
 
 Wir waren ca. 40 Besucher und .... Details:
-* [Folien]()
-* [Youtube-Video]() (Danke an Herrn Axel Fischer)
-* [Code](https://github.com/)
+* [Folien TODO]()
+* [Youtube-Video TODO]() (Danke an Herrn Axel Fischer)
+* [Code TODO](https://github.com/)
 
 
 # 21. Info-Treff am 12. September 2018
@@ -236,9 +236,9 @@ Wir waren ca. 40 Besucher und .... Details:
 Boost.Spirit -- Parsing Structured Text with C++ (Tutorial von Timo Bingmann)
 
 Wir waren ca. 30 Besucher und haben dem Tutorial in Form eines Vortrags und Live-Codings gelauscht. Details:
-* [Folien]()
+* [Folien TODO]()
 * [Youtube-Video](https://youtu.be/gYAheppw73U) (Danke an Herrn Axel Fischer)
-* [Code](https://github.com/)
+* [Code TODO](https://github.com/)
 
 
 # 22. Info-Treff am 10. Oktober 2018
@@ -246,8 +246,8 @@ Wir waren ca. 30 Besucher und haben dem Tutorial in Form eines Vortrags und Live
 TDD mit Googlemock (Dojo von Michael König)
 
 Wir waren ca 14 Besucher und haben versucht, im strengen TDD-Zyklus und sauberem Mocking einen Server für Zeitmessungen zu testen. Details:
-* [Folien]()
-* [Code](https://github.com/)
+* [Folien TODO]()
+* [Code TODO](https://github.com/)
 
 
 # 23. Info-Treff am 7. November 2018
@@ -255,17 +255,17 @@ Wir waren ca 14 Besucher und haben versucht, im strengen TDD-Zyklus und sauberem
 Imperative Calisthenics (Workshop von Marius Elvert)
 
 Wir waren ca. 16 Besucher und haben über 3 iterationen versucht, minesweeper zu implementieren ohne OOP und mit vielen weiteren  Einschränkungen. Details:
-* [Folien]()
-* [Code](https://github.com/)
+* [Folien TODO]()
+* [Code TODO](https://github.com/)
 
 # 24. Info-Treff am 12. Dezember 2018
 
 Fuzzing in C++ (Vortrag von Birk Kauer)
 
 Wir waren ca  Besucher und .... Details:
-* [Folien]()
-* [Youtube-Video]() (Danke an Herrn Axel Fischer)
-* [Code](https://github.com/)
+* [Folien TODO]()
+* [Youtube-Video](https://www.youtube.com/watch?v=pgfq48A46BM&list=PLfk0Dfh13pBMYw0d5kKxi3eQOE3XK4Hiq&index=7) (Danke an Herrn Axel Fischer)
+* [Code TODO](https://github.com/)
 
 
 # 25. Info-Treff am 9. Januar 2019
@@ -288,5 +288,16 @@ Advanced Futures and Promises in C++ (Vortrag von Tamino Dauth)
 Die Veranstaltung war zusammen mit der Functional Programmers Usergroup Karlsruhe.
 
 * [Folien]()
+* [Youtube-Video](https://www.youtube.com/watch?v=T5P1CT2J_XI&list=PLfk0Dfh13pBMYw0d5kKxi3eQOE3XK4Hiq&index=8) (Danke an Herrn Axel Fischer)
+* [Article](www.home.hs-karlsruhe.de/~suma0002/publications/advanced-futures-promises-cpp.pdf)
+
+
+# 27. Info-Treff am 13. Februar 2019 
+
+Functional Rust (Vortrag von Oliver Scherer)
+
+Die Veranstaltung war zusammen mit der Functional Programmers Usergroup Karlsruhe.
+
+* [Folien TODO]()
 * [Youtube-Video](https://www.youtube.com/watch?v=T5P1CT2J_XI&list=PLfk0Dfh13pBMYw0d5kKxi3eQOE3XK4Hiq&index=8) (Danke an Herrn Axel Fischer)
 * [Article](www.home.hs-karlsruhe.de/~suma0002/publications/advanced-futures-promises-cpp.pdf)
