@@ -287,7 +287,7 @@ Advanced Futures and Promises in C++ (Vortrag von Tamino Dauth)
 
 Die Veranstaltung war zusammen mit der Functional Programmers Usergroup Karlsruhe.
 
-* [Folien TODO]()
+* [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff26/cpp-futures-promises-presentation-tamino.pdf)
 * [Youtube-Video](https://www.youtube.com/watch?v=T5P1CT2J_XI&list=PLfk0Dfh13pBMYw0d5kKxi3eQOE3XK4Hiq&index=8) (Danke an Herrn Axel Fischer)
 * [Advanced Futures and Promises in C++ article](www.home.hs-karlsruhe.de/~suma0002/publications/advanced-futures-promises-cpp.pdf)
 * [Futures and Promises in Haskell and Scala article](https://www.researchgate.net/profile/Martin_Sulzmann/publication/330066278_Futures_and_promises_in_Haskell_and_Scala/links/5c34f9c6299bf12be3b82486/Futures-and-promises-in-Haskell-and-Scala.pdf)
