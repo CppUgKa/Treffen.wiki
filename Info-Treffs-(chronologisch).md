@@ -293,7 +293,7 @@ Die Veranstaltung war zusammen mit der Functional Programmers Usergroup Karlsruh
 * [Futures and Promises in Haskell and Scala article](https://www.researchgate.net/profile/Martin_Sulzmann/publication/330066278_Futures_and_promises_in_Haskell_and_Scala/links/5c34f9c6299bf12be3b82486/Futures-and-promises-in-Haskell-and-Scala.pdf)
 
 
-# 27. Info-Treff am 13. Februar 2019 
+# 27. Info-Treff am 13. März 2019 
 
 Functional Rust (Vortrag von Oliver Scherer)
 
@@ -302,3 +302,13 @@ Die Veranstaltung war zusammen mit der Functional Programmers Usergroup Karlsruh
 * [Folien TODO]()
 * [Youtube-Video](https://www.youtube.com/watch?v=etrWVzEhtUM&list=PLfk0Dfh13pBMYw0d5kKxi3eQOE3XK4Hiq&index=9) (Danke an KIT | WEBCAST)
 
+
+# 28. Info-Treff am 10. April 2019 
+
+C++ Objektlayout & Konsequenzen (Vortrag & Exploration von Johannes Bechberger)
+
+Es waren 20 Besucher anwesend, die fließig mitdiskutiert haben.
+
+* [Folien TODO]()
+* [Audio-Aufzeichnung des Vortrags](https://drive.google.com/file/d/1hCU_uSLdbLf760T3kDsXhKCWw4PAuIZm/view?usp=sharing)
+* [Audio-Aufzeichnung der Frage- und Antwort-Runde](https://github.com/CppUgKa/Treffen/blob/master/Treff28/Objectlayout_Johannes_Diskussion.mp3)
