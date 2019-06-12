@@ -4,7 +4,7 @@ Jedes Mitglied kann beliebig viele Bücher ausleihen, sollte sie aber zum nächs
 | ------------- |:------------:| -------:| -------------:| ---------------------:|
 | Clean Code    | Martin       | mitp    | | |
 | Clean Coder   | Martin       | mitp    | David Fa. | |
-| Clean Architecture| Martin   | mitp    | Dennis Lü. | |
+| Clean Architecture| Martin   | mitp    |  | |
 | C++ - Lernen und professionell anwenden| Kirch, Prinz |mitp  | | |
 | C++ - Das Übungsbuch (5.A.)| Kirch, Prinz |mitp  | | |
 
