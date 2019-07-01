@@ -312,3 +312,22 @@ Es waren 20 Besucher anwesend, die fließig mitdiskutiert haben.
 * [Folien TODO]()
 * [Audio-Aufzeichnung des Vortrags](https://drive.google.com/file/d/1hCU_uSLdbLf760T3kDsXhKCWw4PAuIZm/view?usp=sharing)
 * [Audio-Aufzeichnung der Frage- und Antwort-Runde](https://github.com/CppUgKa/Treffen/blob/master/Treff28/Objectlayout_Johannes_Diskussion.mp3)
+
+# 29. Info-Treff am 8. Mai 2019 
+
+ Bug-Mystery (interaktive Bug-Hunt von Robert Schneider)
+
+* [Folien TODO]()
+* [Audio-Aufzeichnung des Vortrags](https://drive.google.com/file/d/1hCU_uSLdbLf760T3kDsXhKCWw4PAuIZm/view?usp=sharing)
+* [Audio-Aufzeichnung der Frage- und Antwort-Runde](https://github.com/CppUgKa/Treffen/blob/master/Treff28/Objectlayout_Johannes_Diskussion.mp3)
+
+# 30. Info-Treff am 12. Juni 2019 
+
+Clean Architecture (sprachagnostischer Vortrag von Daniel Lindner)
+
+Es waren ca. 70 Besucher anwesend, die fließig mitdiskutiert haben.
+
+* [Folien TODO]()
+* [Audio-Aufzeichnung des Vortrags](https://drive.google.com/file/d/1hCU_uSLdbLf760T3kDsXhKCWw4PAuIZm/view?usp=sharing)
+* [Audio-Aufzeichnung der Frage- und Antwort-Runde](https://github.com/CppUgKa/Treffen/blob/master/Treff28/Objectlayout_Johannes_Diskussion.mp3)
+* [Video-Aufzeichnung des Vortrags inkl. Frage- und Antwort-Runde](TODO)
