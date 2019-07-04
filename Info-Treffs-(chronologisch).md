@@ -325,9 +325,9 @@ Es waren 20 Besucher anwesend, die fließig mitdiskutiert haben.
 
 Clean Architecture (sprachagnostischer Vortrag von Daniel Lindner)
 
-Es waren ca. 70 Besucher anwesend, die fließig mitdiskutiert haben.
+Es waren ca. 80 Besucher anwesend, die fließig mitdiskutiert haben.
 
-* [Folien TODO]()
-* [Audio-Aufzeichnung des Vortrags](https://drive.google.com/file/d/1hCU_uSLdbLf760T3kDsXhKCWw4PAuIZm/view?usp=sharing)
-* [Audio-Aufzeichnung der Frage- und Antwort-Runde](https://github.com/CppUgKa/Treffen/blob/master/Treff28/Objectlayout_Johannes_Diskussion.mp3)
+* [Folien TODO](https://github.com/CppUgKa/Treffen/blob/master/Treff30/CleanArchitecture_DanielLindner.pdf)
+* [Audio-Aufzeichnung des Vortrags](https://github.com/CppUgKa/Treffen/blob/master/Treff30/CleanArchitecture_DanielLindner.mp3)
+* [Audio-Aufzeichnung der Frage- und Antwort-Runde](https://github.com/CppUgKa/Treffen/blob/master/Treff30/CleanArchitecture_Diskussion.mp3)
 * [Video-Aufzeichnung des Vortrags inkl. Frage- und Antwort-Runde](TODO)
