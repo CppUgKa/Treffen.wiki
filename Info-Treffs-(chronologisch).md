@@ -327,7 +327,23 @@ Clean Architecture (sprachagnostischer Vortrag von Daniel Lindner)
 
 Es waren ca. 80 Besucher anwesend, die fließig mitdiskutiert haben.
 
-* [Folien TODO](https://github.com/CppUgKa/Treffen/blob/master/Treff30/CleanArchitecture_DanielLindner.pdf)
+* [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff30/CleanArchitecture_DanielLindner.pdf)
 * [Audio-Aufzeichnung des Vortrags](https://github.com/CppUgKa/Treffen/blob/master/Treff30/CleanArchitecture_DanielLindner.mp3)
 * [Audio-Aufzeichnung der Frage- und Antwort-Runde](https://github.com/CppUgKa/Treffen/blob/master/Treff30/CleanArchitecture_Diskussion.mp3)
 * [Video-Aufzeichnung des Vortrags inkl. Frage- und Antwort-Runde](TODO)
+
+
+# 31. Info-Treff am 10. Juli 2019 
+
+Get-Together bei Clausmark
+
+Wir waren bei Clausmark im Konferenzraum und haben folgende Videos & andere Online-Infos angeschaut und darüber diskutiert:
+
+* [Lightning Talk CppCon 2018: Forwarding Values... and Backwarding Them Too?](https://www.youtube.com/watch?v=hwT8K3-NH1w), mit Diskussion über Move-Semantics and Value-Categories
+* [Lightning Talk CppCon 2018: You're Not as Smart as You Think You Are](https://www.youtube.com/watch?v=fbkfH0IZW8g)
+* [Lightning Talk CppCon 2018: Zero-Overhead Compiler Pessimization](https://www.youtube.com/watch?v=AmmTNBUuqPA)
+* [Lightning Talk CppCon 2018: Dangling in French and English](https://www.youtube.com/watch?v=jieYLTcmTS0&list=PLHTh1InhhwT7GoW7bjOEe2EjyOTkm6Mgd&index=32)
+* [Initialisierungen in C++](https://blog.tartanllama.xyz/initialization-is-bonkers/)
+* [Gartner's IT Market Clock for Programming Languages](http://www.atk-idea.com/2016/02/which-programing-languages-do-i-need-to.html) und [RedMonk Programming Language Ranking Trend](https://redmonk.com/rstephens/files/2019/07/top20_201906.png) und [RedMonk Programming Language Ranking Data](https://redmonk.com/sogrady/2019/07/18/language-rankings-6-19/) und [Energy Efficiency Across Programming Languages](https://image.slidesharecdn.com/sblp-171003085235/95/towards-a-green-ranking-for-programming-languages-21-638.jpg?cb=1507713299)
+* [WAT Lightning Talk (Ruby and Javascript)](https://www.destroyallsoftware.com/talks/wat) und [The Birth and Death of Javascript](https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript), mit Diskussion über WebAssembly und WASI
+* TODO
