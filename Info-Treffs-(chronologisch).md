@@ -337,18 +337,18 @@ Es waren ca. 80 Besucher anwesend, die fließig mitdiskutiert haben.
 
 Get-Together bei Clausmark
 
-Wir waren bei Clausmark im Konferenzraum und haben folgende Videos & andere Online-Infos angeschaut und darüber diskutiert:
+Wir waren bei Clausmark im Konferenzraum und haben den großen Bildschrif genutzt, um uns viele Videos und weitere Online-Infos anzuschauen. Besonders wertvoll waren die Diskussionen darüber, damit jeder versteht, worum es geht und sich durch den gegenseitigen Austausch eine Meinung bilden kann.
 
 * [Lightning Talk CppCon 2018: Forwarding Values... and Backwarding Them Too?](https://www.youtube.com/watch?v=hwT8K3-NH1w), mit Diskussion über Move-Semantics and Value-Categories
 * [Lightning Talk CppCon 2018: You're Not as Smart as You Think You Are](https://www.youtube.com/watch?v=fbkfH0IZW8g)
 * [Lightning Talk CppCon 2018: Zero-Overhead Compiler Pessimization](https://www.youtube.com/watch?v=AmmTNBUuqPA)
 * [Lightning Talk CppCon 2018: Dangling in French and English](https://www.youtube.com/watch?v=jieYLTcmTS0&list=PLHTh1InhhwT7GoW7bjOEe2EjyOTkm6Mgd&index=32)
-* [Initialisierungen in C++ Blog](https://blog.tartanllama.xyz/initialization-is-bonkers/) und [Video](TODO)
 * [C++ Trends](https://isocpp.org/std/status)
 * [C++ Concepts](https://en.cppreference.com/w/cpp/language/constraints)
 * [C++ Metaclasses](https://www.fluentcpp.com/2018/03/09/c-metaclasses-proposal-less-5-minutes/)
 * [JIT function templates](https://arxiv.org/pdf/1904.08555) mit Diskussionen über Anwendungsbeispiele wie Spiele-Programmierung, TensorFlow, HPC
 * Diskussion über die Komplexität von C++, mit Verweis auf [Scott Meyers Video](https://events.yandex.ru/lib/talks/1954/) und [Blog-Artikel wie z.B. von greaterthanzero](https://blog.greaterthanzero.com/post/58482859780/c-and-the-culture-of-complexity)
+* [18 verschiedene Initialisierungen in C++](https://blog.tartanllama.xyz/initialization-is-bonkers/) und [ähnliches Video von Josuttis](https://www.youtube.com/watch?v=7DTlWPgX6zs)
 * [Gartner's IT Market Clock for Programming Languages](http://www.atk-idea.com/2016/02/which-programing-languages-do-i-need-to.html) und [RedMonk Programming Language Ranking Trend](https://redmonk.com/rstephens/files/2019/07/top20_201906.png) und [RedMonk Programming Language Ranking Data](https://redmonk.com/sogrady/2019/07/18/language-rankings-6-19/) und [Energy Efficiency Across Programming Languages](https://image.slidesharecdn.com/sblp-171003085235/95/towards-a-green-ranking-for-programming-languages-21-638.jpg?cb=1507713299)
 * [Rust im Linux-Umfeld](https://github.com/uutils/coreutils)
 * [WAT Lightning Talk (Ruby and Javascript)](https://www.destroyallsoftware.com/talks/wat) und [The Birth and Death of Javascript](https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript), mit Diskussion über [WebAssembly](https://webassembly.org/) und [WASI](https://github.com/WebAssembly/WASI)
