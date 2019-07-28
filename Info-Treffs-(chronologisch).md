@@ -337,7 +337,7 @@ Es waren ca. 80 Besucher anwesend, die fließig mitdiskutiert haben.
 
 Get-Together bei Clausmark
 
-Wir waren bei Clausmark im Konferenzraum und haben den großen Bildschrif genutzt, um uns viele Videos und weitere Online-Infos anzuschauen. Besonders wertvoll waren die Diskussionen darüber, damit jeder versteht, worum es geht und sich durch den gegenseitigen Austausch eine Meinung bilden kann.
+Wir waren bei Clausmark im Konferenzraum und haben den großen Bildschirm genutzt, um uns viele Videos und weitere Online-Infos anzuschauen. Besonders wertvoll waren die Diskussionen darüber, damit jeder versteht, worum es geht und sich durch den gegenseitigen Austausch eine Meinung bilden kann.
 
 * [Lightning Talk CppCon 2018: Forwarding Values... and Backwarding Them Too?](https://www.youtube.com/watch?v=hwT8K3-NH1w), mit Diskussion über Move-Semantics and Value-Categories
 * [Lightning Talk CppCon 2018: You're Not as Smart as You Think You Are](https://www.youtube.com/watch?v=fbkfH0IZW8g)
