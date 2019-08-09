@@ -299,7 +299,8 @@ Functional Rust (Vortrag von Oliver Scherer)
 
 Die Veranstaltung war zusammen mit der Functional Programmers Usergroup Karlsruhe.
 
-* [Folien TODO]()
+* [Folien (html)](https://github.com/CppUgKa/Treffen/blob/master/Treff27/talk.html)
+* [Folienbeschreibung (md)](https://github.com/CppUgKa/Treffen/blob/master/Treff27/main.md)
 * [Youtube-Video](https://www.youtube.com/watch?v=etrWVzEhtUM&list=PLfk0Dfh13pBMYw0d5kKxi3eQOE3XK4Hiq&index=9) (Danke an KIT | WEBCAST)
 
 
@@ -309,9 +310,17 @@ C++ Objektlayout & Konsequenzen (Vortrag & Exploration von Johannes Bechberger)
 
 Es waren 20 Besucher anwesend, die fließig mitdiskutiert haben.
 
-* [Folien TODO]()
+* [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff28/Objectlayout_Johannes.pdf)
 * [Audio-Aufzeichnung des Vortrags](https://drive.google.com/file/d/1hCU_uSLdbLf760T3kDsXhKCWw4PAuIZm/view?usp=sharing)
 * [Audio-Aufzeichnung der Frage- und Antwort-Runde](https://github.com/CppUgKa/Treffen/blob/master/Treff28/Objectlayout_Johannes_Diskussion.mp3)
+* [Godbolt: Statically Bound Methods](https://godbolt.org/z/PWovRj)
+* [Godbolt: V-Tables](https://godbolt.org/z/Tavc3W)
+* [Godbolt: Calling Dynamic Methods in the Constructor](https://godbolt.org/z/HP8RgV)
+* [Godbolt: this and Upcasts](https://godbolt.org/z/2jb2VJ)
+* [Godbolt: Non-virtual Multiple Inheritance](https://godbolt.org/z/3yy9C2)
+* [Godbolt: Virtual Multiple Inheritance](https://godbolt.org/z/uQOY4K)
+* [Godbolt: Dynamic Cast](https://godbolt.org/z/T2HiYE)
+* [Godbolt: Dynamic Cast 2](https://godbolt.org/z/0M06nU)
 
 # 29. Info-Treff am 8. Mai 2019 
 
