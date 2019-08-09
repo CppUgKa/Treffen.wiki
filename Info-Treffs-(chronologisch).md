@@ -262,10 +262,11 @@ Wir waren ca. 16 Besucher und haben über 3 iterationen versucht, minesweeper zu
 
 Fuzzing in C++ (Vortrag von Birk Kauer)
 
-Wir waren ca  Besucher und .... Details:
-* [Folien TODO]()
+Wir waren ca 50 Besucher.
+
+* [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff24/Birk_Cpp_Fuzzer_ASAN.pdf)
 * [Youtube-Video](https://www.youtube.com/watch?v=pgfq48A46BM&list=PLfk0Dfh13pBMYw0d5kKxi3eQOE3XK4Hiq&index=7) (Danke an Herrn Axel Fischer)
-* [Code TODO](https://github.com/)
+* [Dizzy Code](https://github.com/ernw/dizzy)
 
 
 # 25. Info-Treff am 9. Januar 2019
