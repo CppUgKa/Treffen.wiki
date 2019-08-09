@@ -326,6 +326,8 @@ Es waren 20 Besucher anwesend, die fließig mitdiskutiert haben.
 
  Bug-Mystery (interaktive Bug-Hunt von Robert Schneider)
 
+Es waren ca. 30 Besucher anwesend, die fließig mitgerätselt haben.
+
 * [Folien TODO]()
 * [Audio-Aufzeichnung des Vortrags](https://drive.google.com/file/d/1hCU_uSLdbLf760T3kDsXhKCWw4PAuIZm/view?usp=sharing)
 * [Audio-Aufzeichnung der Frage- und Antwort-Runde](https://github.com/CppUgKa/Treffen/blob/master/Treff28/Objectlayout_Johannes_Diskussion.mp3)
