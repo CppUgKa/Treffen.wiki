@@ -339,7 +339,7 @@ Es waren ca. 80 Besucher anwesend, die fließig mitdiskutiert haben.
 * [Folien](https://github.com/CppUgKa/Treffen/blob/master/Treff30/CleanArchitecture_DanielLindner.pdf)
 * [Audio-Aufzeichnung des Vortrags](https://github.com/CppUgKa/Treffen/blob/master/Treff30/CleanArchitecture_DanielLindner.mp3)
 * [Audio-Aufzeichnung der Frage- und Antwort-Runde](https://github.com/CppUgKa/Treffen/blob/master/Treff30/CleanArchitecture_Diskussion.mp3)
-* [Video-Aufzeichnung des Vortrags inkl. Frage- und Antwort-Runde](https://www.youtube.com/watch?v=Kyc-RS6i_x8)
+* [Video-Aufzeichnung des Vortrags (ohne Frage- und Antwort-Runde)](https://www.youtube.com/watch?v=Kyc-RS6i_x8)
 
 
 # 31. Info-Treff am 10. Juli 2019 
