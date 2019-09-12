@@ -364,3 +364,23 @@ Wir waren bei Clausmark im Konferenzraum und haben den großen Bildschirm genutz
 * [Gartner's IT Market Clock for Programming Languages](http://www.atk-idea.com/2016/02/which-programing-languages-do-i-need-to.html) und [RedMonk Programming Language Ranking Trend](https://redmonk.com/rstephens/files/2019/07/top20_201906.png) und [RedMonk Programming Language Ranking Data](https://redmonk.com/sogrady/2019/07/18/language-rankings-6-19/) und [Energy Efficiency Across Programming Languages](https://image.slidesharecdn.com/sblp-171003085235/95/towards-a-green-ranking-for-programming-languages-21-638.jpg?cb=1507713299)
 * [Rust im Linux-Umfeld](https://github.com/uutils/coreutils)
 * [WAT Lightning Talk (Ruby and Javascript)](https://www.destroyallsoftware.com/talks/wat) und [The Birth and Death of Javascript](https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript), mit Diskussion über [WebAssembly](https://webassembly.org/) und [WASI](https://github.com/WebAssembly/WASI)
+
+# 32. Info-Treff am 10. August 2019 
+
+Odyssee von C nach C++ (Ein Reisebericht von Max Bruckner)
+
+Es waren ca. 30 Besucher anwesend. Wie immer wurde während und nach dem Vortrag kräftig diskutiert.
+
+* [die Vortragsfolien](https://fsmaxb.github.io/CppUgKa-Vortrag-Odyssee/)
+* [der Soundtrack zum Vortrag](https://github.com/CppUgKa/Treffen/blob/master/Treff32/CCppReisebericht_Vortrag_MaxBruckner.mp3)
+* [der Soundtrack zur Frage&Antwort-Runde](https://github.com/CppUgKa/Treffen/blob/master/Treff32/CCppReisebericht_Diskussion.mp3)
+
+# 33. Info-Treff am 11. September 2019 
+
+We were 30 visitors; by request we switched spontaneously to English. 
+
+* [the slides](https://github.com/CppUgKa/Treffen/blob/master/Treff33/CuriousCpp_AchimGuckenberger.pdf)
+
+
+
+Es waren ca. 30 Besucher anwesend, die sich 
