@@ -377,10 +377,8 @@ Es waren ca. 30 Besucher anwesend. Wie immer wurde während und nach dem Vortrag
 
 # 33. Info-Treff am 11. September 2019 
 
+Die schattigen Ecken von C++ (Vortrag von Achim Guckenberger)
+
 We were 30 visitors; by request we switched spontaneously to English. 
 
 * [the slides](https://github.com/CppUgKa/Treffen/blob/master/Treff33/CuriousCpp_AchimGuckenberger.pdf)
-
-
-
-Es waren ca. 30 Besucher anwesend, die sich 
